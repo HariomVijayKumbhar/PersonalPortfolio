@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b12"/>
+      <stop offset="100%" stop-color="#131726"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  <circle cx="110" cy="80" r="170" fill="#a855f7" opacity="0.07"/>
+  <circle cx="690" cy="390" r="190" fill="#00f0ff" opacity="0.09"/>
+  
+  <rect x="36" y="54" width="728" height="370" rx="16" fill="#0f1320" stroke="#242c44" stroke-width="1.5"/>
+  <rect x="36" y="54" width="728" height="40" rx="16" fill="#161b2e"/>
+  <rect x="36" y="78" width="728" height="16" fill="#161b2e"/>
+  <line x1="36" y1="94" x2="764" y2="94" stroke="#242c44" stroke-width="1"/>
+  <circle cx="62" cy="74" r="5.5" fill="#ef4444"/>
+  <circle cx="80" cy="74" r="5.5" fill="#f59e0b"/>
+  <circle cx="98" cy="74" r="5.5" fill="#10b981"/>
+  <text x="122" y="78" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">One-For-All — Class 10 Notes</text>
+  <rect x="602" y="63" width="144" height="22" rx="11" fill="#0b1220" stroke="#a855f7" stroke-width="1"/>
+  <text x="674" y="78" font-family="'Inter', system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#a855f7" text-anchor="middle">PUBLIC FORK</text>
+  <g transform="translate(0, 14)">
+  
+  <rect x="62" y="92" width="676" height="306" rx="10" fill="#13192a" stroke="#7928ca" stroke-dasharray="6,4"/>
+  <rect x="86" y="114" width="244" height="26" rx="13" fill="rgba(121,40,202,0.2)" stroke="#a855f7"/>
+  <text x="208" y="131" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#d8b4fe" text-anchor="middle">FORK OF SUBAHANPATHAN/ONE-FOR-ALL</text>
+  <text x="86" y="176" font-family="'Space Grotesk', sans-serif" font-size="22" font-weight="700" fill="#f8fafc">One-For-All — Class 10 Study Portal</text>
+  <text x="86" y="206" font-family="'Inter', sans-serif" font-size="13" fill="#94a3b8">Public GitHub fork preserved without claiming original authorship</text>
+  <rect x="86" y="236" width="142" height="122" rx="8" fill="#171f36"/>
+  <text x="157" y="280" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" fill="#00f0ff" text-anchor="middle">Mathematics</text>
+  <text x="157" y="306" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Ch 1-5 &amp; PYQs</text>
+  <rect x="246" y="236" width="142" height="122" rx="8" fill="#171f36"/>
+  <text x="317" y="280" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" fill="#10b981" text-anchor="middle">Science</text>
+  <text x="317" y="306" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Chapter Notes</text>
+  <rect x="406" y="236" width="142" height="122" rx="8" fill="#171f36"/>
+  <text x="477" y="280" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" fill="#f59e0b" text-anchor="middle">History</text>
+  <text x="477" y="306" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Chapter Notes</text>
+  <rect x="566" y="236" width="148" height="122" rx="8" fill="#171f36"/>
+  <text x="640" y="280" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" fill="#c084fc" text-anchor="middle">Geography</text>
+  <text x="640" y="306" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8" text-anchor="middle">Static HTML Pages</text>
+
+  </g>
+
+</svg>

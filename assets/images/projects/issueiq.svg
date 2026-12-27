@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b12"/>
+      <stop offset="100%" stop-color="#131726"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#7928ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  <circle cx="110" cy="80" r="170" fill="#00f0ff" opacity="0.07"/>
+  <circle cx="690" cy="390" r="190" fill="#7928ca" opacity="0.09"/>
+  
+  <rect x="36" y="54" width="728" height="370" rx="16" fill="#0f1320" stroke="#242c44" stroke-width="1.5"/>
+  <rect x="36" y="54" width="728" height="40" rx="16" fill="#161b2e"/>
+  <rect x="36" y="78" width="728" height="16" fill="#161b2e"/>
+  <line x1="36" y1="94" x2="764" y2="94" stroke="#242c44" stroke-width="1"/>
+  <circle cx="62" cy="74" r="5.5" fill="#ef4444"/>
+  <circle cx="80" cy="74" r="5.5" fill="#f59e0b"/>
+  <circle cx="98" cy="74" r="5.5" fill="#10b981"/>
+  <text x="122" y="78" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">IssueIQ — GitHub Triage Agent</text>
+  <rect x="602" y="63" width="144" height="22" rx="11" fill="#0b1220" stroke="#00f0ff" stroke-width="1"/>
+  <text x="674" y="78" font-family="'Inter', system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#00f0ff" text-anchor="middle">FASTAPI + CLAUDE</text>
+  <g transform="translate(0, 14)">
+  
+  <rect x="62" y="92" width="410" height="190" rx="10" fill="#13192a" stroke="#242c44"/>
+  <text x="82" y="120" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Autonomous Issue Triage Report</text>
+  <rect x="82" y="136" width="84" height="24" rx="12" fill="rgba(239,68,68,0.2)" stroke="#ef4444"/>
+  <text x="124" y="152" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#fca5a5" text-anchor="middle">PRIORITY P1</text>
+  <rect x="176" y="136" width="136" height="24" rx="12" fill="rgba(0,240,255,0.12)" stroke="#00f0ff"/>
+  <text x="244" y="152" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#00f0ff" text-anchor="middle">Duplicate Check: #42</text>
+  <rect x="322" y="136" width="132" height="24" rx="12" fill="rgba(16,185,129,0.15)" stroke="#10b981"/>
+  <text x="388" y="152" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#34d399" text-anchor="middle">HMAC Verified</text>
+  <text x="82" y="190" font-family="monospace" font-size="11.5" fill="#cbd5e1">Tools: get_issue -&gt; list_repo_issues</text>
+  <text x="82" y="214" font-family="monospace" font-size="11.5" fill="#cbd5e1">       search_similar_issues -&gt; synthesize</text>
+  <text x="82" y="242" font-family="'Inter', sans-serif" font-size="12" fill="#94a3b8">Drafted context-aware maintainer first response</text>
+  <text x="82" y="264" font-family="'Inter', sans-serif" font-size="11" fill="#f59e0b">Slack P0/P1 alert webhook triggered</text>
+  <!-- Analytics Recharts box -->
+  <rect x="490" y="92" width="248" height="190" rx="10" fill="#13192a" stroke="#242c44"/>
+  <text x="510" y="120" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Severity Telemetry</text>
+  <rect x="520" y="198" width="32" height="62" rx="4" fill="#ef4444"/>
+  <rect x="568" y="160" width="32" height="100" rx="4" fill="#f59e0b"/>
+  <rect x="616" y="142" width="32" height="118" rx="4" fill="#00f0ff"/>
+  <rect x="664" y="182" width="32" height="78" rx="4" fill="#7928ca"/>
+  <text x="536" y="274" font-family="'Inter', sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">P0</text>
+  <text x="584" y="274" font-family="'Inter', sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">P1</text>
+  <text x="632" y="274" font-family="'Inter', sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">P2</text>
+  <text x="680" y="274" font-family="'Inter', sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">P3</text>
+  <!-- Bottom pipeline strip -->
+  <rect x="62" y="298" width="676" height="100" rx="10" fill="#0f1524" stroke="#242c44"/>
+  <text x="82" y="324" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="700" fill="#00f0ff">FASTAPI ENDPOINTS</text>
+  <rect x="82" y="340" width="144" height="38" rx="8" fill="#171f36" stroke="#2e3a5c"/>
+  <text x="154" y="363" font-family="monospace" font-size="11.5" fill="#e2e8f0" text-anchor="middle">POST /analyze</text>
+  <rect x="244" y="340" width="156" height="38" rx="8" fill="#171f36" stroke="#2e3a5c"/>
+  <text x="322" y="363" font-family="monospace" font-size="11.5" fill="#e2e8f0" text-anchor="middle">POST /analyze/batch</text>
+  <rect x="418" y="340" width="148" height="38" rx="8" fill="#171f36" stroke="#2e3a5c"/>
+  <text x="492" y="363" font-family="monospace" font-size="11.5" fill="#e2e8f0" text-anchor="middle">GET /analytics</text>
+  <rect x="584" y="340" width="136" height="38" rx="8" fill="#171f36" stroke="#2e3a5c"/>
+  <text x="652" y="363" font-family="monospace" font-size="11.5" fill="#e2e8f0" text-anchor="middle">/webhook/github</text>
+
+  </g>
+
+</svg>

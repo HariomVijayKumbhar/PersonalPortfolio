@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Hariom Vijay Kumbhar - Full Stack &amp; AI Developer</title>
+  <meta name="description" content="Explore 19 engineering projects and GitHub repositories by Hariom Vijay Kumbhar across AI Agents, Full Stack platforms, Cybersecurity tools, and Mobile apps.">
+  <meta name="keywords" content="Hariom Vijay Kumbhar, Projects, AI Agents, Full Stack, Cybersecurity, Mobile, React, Next.js, Node.js, FastAPI, Claude API, Gemini API, RAG, WebGL">
+  <meta name="author" content="Hariom Vijay Kumbhar">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hariomvijaykumbhar.github.io/portfolio-3d/projects.html">
+  <meta property="og:title" content="Projects | Hariom Vijay Kumbhar - Full Stack &amp; AI Developer">
+  <meta property="og:description" content="Explore 19 full-stack, AI agent, cybersecurity, and mobile projects built with React, Next.js, FastAPI, and RAG architectures.">
+  <meta property="og:image" content="https://hariomvijaykumbhar.github.io/portfolio-3d/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects | Hariom Vijay Kumbhar - Full Stack &amp; AI Developer">
+  <meta name="twitter:description" content="Explore 19 full-stack, AI agent, cybersecurity, and mobile projects built with React, Next.js, FastAPI, and RAG architectures.">
+  <meta name="twitter:image" content="https://hariomvijaykumbhar.github.io/portfolio-3d/assets/images/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Shared Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Hariom Vijay Kumbhar Portfolio Home">
+        <span class="brand__badge" aria-hidden="true"></span>
+        <span>Hariom.dev</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary Desktop Navigation">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li><a href="about.html#achievements" class="nav__link">Achievements</a></li>
+          <li><a href="projects.html" class="nav__link nav__link--active">Projects</a></li>
+          <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle light and dark color theme">
+          <svg class="icon-sun" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg class="icon-moon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle mobile menu">
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+          <span class="menu-toggle__bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-nav-overlay" class="mobile-nav__overlay" aria-hidden="true"></div>
+  <aside id="mobile-nav" class="mobile-nav" aria-hidden="true" aria-label="Mobile Navigation Drawer">
+    <nav>
+      <ul class="mobile-nav__list">
+        <li><a href="index.html" class="mobile-nav__link">Home</a></li>
+        <li><a href="about.html" class="mobile-nav__link">About</a></li>
+        <li><a href="about.html#achievements" class="mobile-nav__link">Achievements</a></li>
+        <li><a href="projects.html" class="mobile-nav__link mobile-nav__link--active">Projects</a></li>
+        <li><a href="contact.html" class="mobile-nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main id="main-content" class="page-main">
+    <div class="container">
+      <!-- Section Header -->
+      <header class="section-header reveal-on-scroll">
+        <span class="section-header__tag">Portfolio Showcase</span>
+        <h1 class="section-header__title">Featured <span class="gradient-text">Engineering Projects</span></h1>
+        <p class="section-header__subtitle">Explore 19 projects and GitHub repositories spanning Autonomous AI Agents, Full Stack systems, Cybersecurity tools, and Mobile apps. Click any card for visual preview and specifications.</p>
+      </header>
+
+      <!-- Category Filter Navigation -->
+      <div class="projects-filter reveal-on-scroll" role="toolbar" aria-label="Filter projects by technology specialization">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (19)</button>
+        <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI</button>
+        <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full Stack</button>
+        <button type="button" class="filter-btn" data-filter="cybersecurity" aria-pressed="false">Cybersecurity</button>
+        <button type="button" class="filter-btn" data-filter="mobile-games" aria-pressed="false">Mobile &amp; Games</button>
+        <button type="button" class="filter-btn" data-filter="other" aria-pressed="false">Forks &amp; Docs</button>
+      </div>
+
+      <!-- Dynamic Project Grid Container (All 20 entries rendered directly) -->
+      <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
+
+      <!-- Empty State Fallback -->
+      <div id="projects-empty" style="display: none; text-align: center; padding: var(--space-12) 0;">
+        <p style="font-size: var(--text-lg); color: var(--text-secondary); margin-bottom: var(--space-4);">No projects found in this category.</p>
+        <button type="button" class="btn btn--secondary" onclick="document.querySelector('.filter-btn[data-filter=\'all\']').click()">Show All Projects</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Accessible Project Detail Modal Dialog -->
+  <div id="project-detail-modal" class="project-modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-project-title">
+    <div class="project-modal">
+      <button type="button" class="project-modal__close" aria-label="Close modal window">
+        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+      <header class="project-modal__header">
+        <div class="project-modal__badges"></div>
+        <h2 id="modal-project-title" class="project-modal__title"></h2>
+      </header>
+      <div class="project-modal__image-wrap">
+        <img class="project-modal__image" src="" alt="" width="800" height="450">
+      </div>
+      <h3 class="project-modal__subtitle">Key Capabilities &amp; Architecture</h3>
+      <ul class="project-modal__bullets"></ul>
+      <h3 class="project-modal__subtitle">Tech Stack &amp; Libraries</h3>
+      <div class="project-modal__tech"></div>
+      <div class="project-modal__actions" hidden>
+        <a class="btn btn--primary project-modal__btn-live" target="_blank" rel="noopener noreferrer" hidden>
+          <span>Live Demo</span>
+          <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        </a>
+        <a class="btn btn--secondary project-modal__btn-repo" target="_blank" rel="noopener noreferrer" hidden>
+          <span>GitHub Repository</span>
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="brand">
+          <span class="brand__badge" aria-hidden="true"></span>
+          <span>Hariom Vijay Kumbhar</span>
+        </a>
+        <p style="font-size: var(--text-xs); margin-top: 4px; color: var(--text-muted);">
+          Full Stack Developer | AI Application Developer &bull; Maharashtra, India
+        </p>
+      </div>
+
+      <ul class="footer__socials" aria-label="Social Media Links">
+        <li>
+          <a href="https://github.com/HariomVijayKumbhar" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GitHub Profile">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/hariom-kumbhar-4421a133b/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn Profile">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+        </li>
+      </ul>
+
+      <p class="footer__copyright">
+        &copy; 2026 Hariom Vijay Kumbhar. All rights reserved. Built with modern web standards.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Scroll back to top">
+    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+    </svg>
+  </button>
+
+  <!-- JavaScript Modules -->
+  <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/projects.js"></script>
+</body>
+</html>

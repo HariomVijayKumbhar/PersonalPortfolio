@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="p1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e111a" />
+      <stop offset="100%" stop-color="#181a29" />
+    </linearGradient>
+    <linearGradient id="p1mesh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" />
+      <stop offset="100%" stop-color="#7928ca" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#p1bg)" />
+  <circle cx="200" cy="180" r="140" fill="none" stroke="#00f0ff" stroke-width="2" opacity="0.3" />
+  <circle cx="600" cy="280" r="160" fill="none" stroke="#7928ca" stroke-width="2" opacity="0.3" />
+  <!-- 3D Card Wireframe -->
+  <rect x="150" y="80" width="500" height="290" rx="16" fill="#12131c" stroke="url(#p1mesh)" stroke-width="2" />
+  <circle cx="180" cy="110" r="6" fill="#ff5f56" />
+  <circle cx="200" cy="110" r="6" fill="#ffbd2e" />
+  <circle cx="220" cy="110" r="6" fill="#27c93f" />
+  <line x1="150" y1="135" x2="650" y2="135" stroke="#24273d" stroke-width="2" />
+  <!-- UI Layout inside mockup -->
+  <rect x="180" y="160" width="130" height="170" rx="8" fill="#1a1c2b" stroke="#00f0ff" stroke-width="1.5" />
+  <polygon points="245,190 280,215 280,265 245,290 210,265 210,215" fill="none" stroke="#00f0ff" stroke-width="2" />
+  <rect x="330" y="160" width="280" height="24" rx="6" fill="#24273d" />
+  <rect x="330" y="200" width="220" height="14" rx="4" fill="#1a1c2b" />
+  <rect x="330" y="225" width="260" height="14" rx="4" fill="#1a1c2b" />
+  <rect x="330" y="250" width="180" height="14" rx="4" fill="#1a1c2b" />
+  <rect x="330" y="290" width="140" height="40" rx="8" fill="#00f0ff" />
+  <text x="400" y="315" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" fill="#0a0b10" text-anchor="middle">VIEW 3D MODEL</text>
+  <text x="400" y="410" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="1">NEXUS 3D E-COMMERCE</text>
+</svg>

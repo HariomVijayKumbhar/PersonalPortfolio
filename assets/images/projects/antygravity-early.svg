@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b12"/>
+      <stop offset="100%" stop-color="#131726"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#7928ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  <circle cx="110" cy="80" r="170" fill="#f59e0b" opacity="0.07"/>
+  <circle cx="690" cy="390" r="190" fill="#7928ca" opacity="0.09"/>
+  
+  <rect x="36" y="54" width="728" height="370" rx="16" fill="#0f1320" stroke="#242c44" stroke-width="1.5"/>
+  <rect x="36" y="54" width="728" height="40" rx="16" fill="#161b2e"/>
+  <rect x="36" y="78" width="728" height="16" fill="#161b2e"/>
+  <line x1="36" y1="94" x2="764" y2="94" stroke="#242c44" stroke-width="1"/>
+  <circle cx="62" cy="74" r="5.5" fill="#ef4444"/>
+  <circle cx="80" cy="74" r="5.5" fill="#f59e0b"/>
+  <circle cx="98" cy="74" r="5.5" fill="#10b981"/>
+  <text x="122" y="78" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">AntyGravity — Early Snapshot</text>
+  <rect x="602" y="63" width="144" height="22" rx="11" fill="#0b1220" stroke="#f59e0b" stroke-width="1"/>
+  <text x="674" y="78" font-family="'Inter', system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#f59e0b" text-anchor="middle">EARLY VERSION</text>
+  <g transform="translate(0, 14)">
+  
+  <rect x="62" y="92" width="676" height="306" rx="10" fill="#13192a" stroke="#f59e0b" stroke-dasharray="6,4"/>
+  <rect x="86" y="114" width="170" height="26" rx="13" fill="rgba(245,158,11,0.16)" stroke="#f59e0b"/>
+  <text x="171" y="131" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#fbbf24" text-anchor="middle">EARLY PROTOTYPE SNAPSHOT</text>
+  <text x="86" y="176" font-family="'Space Grotesk', sans-serif" font-size="22" font-weight="700" fill="#f8fafc">AntyGravity (Early Hackathon Repo)</text>
+  <text x="86" y="206" font-family="'Inter', sans-serif" font-size="13" fill="#94a3b8">Initial FastAPI backend &amp; React frontend before Vercel serverless api/ routing</text>
+  <rect x="86" y="236" width="296" height="126" rx="8" fill="#0d1322" stroke="#242c44"/>
+  <text x="104" y="264" font-family="'Space Grotesk', sans-serif" font-size="12.5" font-weight="700" fill="#00f0ff">Snapshot Contents</text>
+  <text x="104" y="290" font-family="monospace" font-size="11.5" fill="#cbd5e1">backend/  -&gt; FastAPI prototype</text>
+  <text x="104" y="314" font-family="monospace" font-size="11.5" fill="#cbd5e1">frontend/ -&gt; Dark neon React UI</text>
+  <text x="104" y="338" font-family="monospace" font-size="11.5" fill="#94a3b8">README.md -&gt; Gravity Score &amp; Chat</text>
+  <rect x="406" y="236" width="308" height="126" rx="8" fill="#0d1322" stroke="#242c44"/>
+  <text x="424" y="264" font-family="'Space Grotesk', sans-serif" font-size="12.5" font-weight="700" fill="#10b981">Superseded By</text>
+  <text x="424" y="292" font-family="'Inter', sans-serif" font-size="12" fill="#e2e8f0">ai-bug-for-github-hackthon</text>
+  <text x="424" y="318" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8">Added api/ serverless handler, root</text>
+  <text x="424" y="338" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8">requirements.txt &amp; vercel.json</text>
+
+  </g>
+
+</svg>

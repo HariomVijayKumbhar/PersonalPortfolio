@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b12"/>
+      <stop offset="100%" stop-color="#131726"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  <circle cx="110" cy="80" r="170" fill="#00f0ff" opacity="0.07"/>
+  <circle cx="690" cy="390" r="190" fill="#ef4444" opacity="0.09"/>
+  
+  <rect x="36" y="54" width="728" height="370" rx="16" fill="#0f1320" stroke="#242c44" stroke-width="1.5"/>
+  <rect x="36" y="54" width="728" height="40" rx="16" fill="#161b2e"/>
+  <rect x="36" y="78" width="728" height="16" fill="#161b2e"/>
+  <line x1="36" y1="94" x2="764" y2="94" stroke="#242c44" stroke-width="1"/>
+  <circle cx="62" cy="74" r="5.5" fill="#ef4444"/>
+  <circle cx="80" cy="74" r="5.5" fill="#f59e0b"/>
+  <circle cx="98" cy="74" r="5.5" fill="#10b981"/>
+  <text x="122" y="78" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">Campus Guardian (HackTheVibe)</text>
+  <rect x="602" y="63" width="144" height="22" rx="11" fill="#0b1220" stroke="#00f0ff" stroke-width="1"/>
+  <text x="674" y="78" font-family="'Inter', system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#00f0ff" text-anchor="middle">HACKATHON BUILD</text>
+  <g transform="translate(0, 14)">
+  
+  <rect x="62" y="92" width="330" height="306" rx="10" fill="#13192a" stroke="#242c44"/>
+  <text x="82" y="120" font-family="'Space Grotesk', sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">Anonymous Incident Reporting</text>
+  <rect x="82" y="140" width="290" height="36" rx="8" fill="#171f36"/>
+  <text x="96" y="162" font-family="'Inter', sans-serif" font-size="11.5" fill="#94a3b8">Category: Ragging / Cyber Safety</text>
+  <rect x="82" y="186" width="290" height="82" rx="8" fill="#171f36"/>
+  <text x="96" y="210" font-family="'Inter', sans-serif" font-size="11.5" fill="#cbd5e1">Confidential report form (Zod validated)</text>
+  <text x="96" y="234" font-family="'Inter', sans-serif" font-size="11" fill="#10b981">Live status tracking for reporters</text>
+  <rect x="82" y="284" width="290" height="38" rx="8" fill="#00f0ff"/>
+  <text x="227" y="308" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="700" fill="#090b12" text-anchor="middle">Submit Confidential Report</text>
+  <rect x="82" y="336" width="290" height="42" rx="8" fill="#0f1524" stroke="#ef4444"/>
+  <text x="227" y="361" font-family="'Inter', sans-serif" font-size="11.5" font-weight="600" fill="#fca5a5" text-anchor="middle">Emergency Helpline Quick Access</text>
+  <!-- Admin & Cyber Awareness -->
+  <rect x="410" y="92" width="328" height="146" rx="10" fill="#13192a" stroke="#242c44"/>
+  <text x="430" y="120" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#00f0ff">Admin ComplaintManager</text>
+  <rect x="430" y="138" width="136" height="78" rx="8" fill="#171f36"/>
+  <text x="446" y="164" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8">StatsCards</text>
+  <text x="446" y="190" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700" fill="#10b981">Resolved</text>
+  <rect x="580" y="138" width="138" height="78" rx="8" fill="#171f36"/>
+  <text x="596" y="164" font-family="'Inter', sans-serif" font-size="11" fill="#94a3b8">Backend</text>
+  <text x="596" y="190" font-family="'Space Grotesk', sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Supabase</text>
+  <rect x="410" y="252" width="328" height="146" rx="10" fill="#13192a" stroke="#242c44"/>
+  <text x="430" y="280" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Cyber Awareness Modules</text>
+  <rect x="430" y="298" width="288" height="16" rx="8" fill="#1e293b"/>
+  <rect x="430" y="298" width="206" height="16" rx="8" fill="#7928ca"/>
+  <text x="430" y="344" font-family="'Inter', sans-serif" font-size="11.5" fill="#cbd5e1">ModuleViewer + ProgressBar (Vitest tested)</text>
+
+  </g>
+
+</svg>

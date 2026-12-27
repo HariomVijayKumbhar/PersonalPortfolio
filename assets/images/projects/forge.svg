@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090b12"/>
+      <stop offset="100%" stop-color="#131726"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#7928ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/><line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/><line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/><line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/><line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+  <circle cx="110" cy="80" r="170" fill="#00f0ff" opacity="0.07"/>
+  <circle cx="690" cy="390" r="190" fill="#7928ca" opacity="0.09"/>
+  
+  <rect x="36" y="54" width="728" height="370" rx="16" fill="#0f1320" stroke="#242c44" stroke-width="1.5"/>
+  <rect x="36" y="54" width="728" height="40" rx="16" fill="#161b2e"/>
+  <rect x="36" y="78" width="728" height="16" fill="#161b2e"/>
+  <line x1="36" y1="94" x2="764" y2="94" stroke="#242c44" stroke-width="1"/>
+  <circle cx="62" cy="74" r="5.5" fill="#ef4444"/>
+  <circle cx="80" cy="74" r="5.5" fill="#f59e0b"/>
+  <circle cx="98" cy="74" r="5.5" fill="#10b981"/>
+  <text x="122" y="78" font-family="'Space Grotesk', system-ui, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">Forge — Autonomous Coding Agent</text>
+  <rect x="602" y="63" width="144" height="22" rx="11" fill="#0b1220" stroke="#00f0ff" stroke-width="1"/>
+  <text x="674" y="78" font-family="'Inter', system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#00f0ff" text-anchor="middle">LIVE ON VERCEL</text>
+  <g transform="translate(0, 14)">
+  
+  <!-- Sidebar steps -->
+  <rect x="62" y="92" width="208" height="306" rx="10" fill="#141a2b" stroke="#242c44"/>
+  <text x="78" y="116" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="700" fill="#94a3b8">AGENT LOOP</text>
+  <rect x="76" y="130" width="180" height="36" rx="8" fill="#0e2a38" stroke="#00f0ff"/>
+  <text x="90" y="152" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#00f0ff">1. Plan &amp; Inspect Repo</text>
+  <rect x="76" y="176" width="180" height="36" rx="8" fill="#1a2138" stroke="#2e3858"/>
+  <text x="90" y="198" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">2. Act in Docker Sandbox</text>
+  <rect x="76" y="222" width="180" height="36" rx="8" fill="#1a2138" stroke="#2e3858"/>
+  <text x="90" y="244" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">3. Observe &amp; Run Tests</text>
+  <rect x="76" y="268" width="180" height="36" rx="8" fill="#1a2138" stroke="#2e3858"/>
+  <text x="90" y="290" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">4. Reflect &amp; Gate PR</text>
+  <rect x="76" y="324" width="180" height="54" rx="8" fill="#101524" stroke="#7928ca"/>
+  <text x="90" y="346" font-family="'Inter', sans-serif" font-size="11" fill="#c084fc">LLM Router Failover</text>
+  <text x="90" y="366" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Claude 3.5 -&gt; Gemini</text>
+  <!-- Stream terminal -->
+  <rect x="288" y="92" width="450" height="306" rx="10" fill="#0b0e17" stroke="#242c44"/>
+  <text x="306" y="118" font-family="monospace" font-size="12" fill="#00f0ff">$ POST /agent/run  { repo_url, task }</text>
+  <text x="306" y="144" font-family="monospace" font-size="11.5" fill="#10b981">[sandbox] container: --network none (512MB / 1 CPU)</text>
+  <text x="306" y="168" font-family="monospace" font-size="11.5" fill="#94a3b8">[stream]  SSE Last-Event-ID=14 connected</text>
+  <rect x="306" y="186" width="414" height="114" rx="8" fill="#13192a" stroke="#1e293b"/>
+  <text x="322" y="210" font-family="monospace" font-size="11.5" fill="#cbd5e1">diff --git a/src/router.py b/src/router.py</text>
+  <text x="322" y="232" font-family="monospace" font-size="11.5" fill="#10b981">+ validate_path(repo_root, target)</text>
+  <text x="322" y="254" font-family="monospace" font-size="11.5" fill="#10b981">+ redact_secrets(stream_event)</text>
+  <text x="322" y="276" font-family="monospace" font-size="11.5" fill="#94a3b8">  pytest: passed inside isolated overlay</text>
+  <rect x="306" y="318" width="200" height="34" rx="8" fill="#00f0ff"/>
+  <text x="406" y="340" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="700" fill="#090b12" text-anchor="middle">Review &amp; Create PR</text>
+  <rect x="520" y="318" width="200" height="34" rx="8" fill="#161d30" stroke="#334155"/>
+  <text x="620" y="340" font-family="'Inter', sans-serif" font-size="12" font-weight="600" fill="#cbd5e1" text-anchor="middle">Supabase Audit Log</text>
+
+  </g>
+
+</svg>

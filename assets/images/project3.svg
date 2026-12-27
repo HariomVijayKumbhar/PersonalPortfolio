@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="p3bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0c14" />
+      <stop offset="100%" stop-color="#121824" />
+    </linearGradient>
+    <linearGradient id="p3bar" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" />
+      <stop offset="100%" stop-color="#38ef7d" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#p3bg)" />
+  <rect x="120" y="70" width="560" height="310" rx="16" fill="#12131c" stroke="#00f0ff" stroke-width="2" />
+  <!-- 3D Bar chart visualization -->
+  <polygon points="180,310 240,250 300,280 380,200 460,240 540,160 620,180" fill="none" stroke="#00f0ff" stroke-width="3" />
+  <rect x="220" y="210" width="30" height="110" rx="4" fill="url(#p3bar)" opacity="0.85" />
+  <rect x="280" y="240" width="30" height="80" rx="4" fill="url(#p3bar)" opacity="0.85" />
+  <rect x="340" y="180" width="30" height="140" rx="4" fill="url(#p3bar)" opacity="0.85" />
+  <rect x="400" y="150" width="30" height="170" rx="4" fill="url(#p3bar)" opacity="0.85" />
+  <rect x="460" y="190" width="30" height="130" rx="4" fill="url(#p3bar)" opacity="0.85" />
+  <rect x="520" y="130" width="30" height="190" rx="4" fill="url(#p3bar)" opacity="0.85" />
+  <text x="400" y="415" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="1">QUANTUM 3D DATA VISUALIZER</text>
+</svg>
