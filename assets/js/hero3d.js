@@ -41,6 +41,7 @@ export function initHero3D() {
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.2;
   container.appendChild(renderer.domElement);
+  container.classList.add('has-webgl');
 
   // 2. Lighting System
   const ambientLight = new THREE.AmbientLight(0xffffff, 0.7);

@@ -423,17 +423,17 @@ function createProjectCardHTML(project, lazyLoad = false) {
              data-featured="${project.featured}">
       <div class="project-card__inner">
         <div class="project-card__image-wrap">
-          <div class="project-card__badges" aria-label="Project categories">
-            ${badgesHTML}
-          </div>
           <img src="${project.image}" 
-               onerror="if(!this.dataset.svgTried){this.dataset.svgTried='1';this.src='${project.svgFallback}';}else{this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27800%27 height=%27450%27%3E%3Crect width=%27800%27 height=%27450%27 fill=%27%230f172a%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27 font-family=%27system-ui%27 font-size=%2722%27 fill=%27%2364748b%27%3EProject Preview%3C/text%3E%3C/svg%3E';}" 
+               onerror="if(!this.dataset.svgTried){this.dataset.svgTried='1';this.src='${project.svgFallback}';}else{this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27800%27 height=%27450%27%3E%3Crect width=%27800%27 height=%27450%27 fill=%27%230f172a%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 dominant-baseline=%27middle%27 text-anchor='middle' font-family=%27system-ui%27 font-size=%2722%27 fill=%27%2364748b%27%3EProject Preview%3C/text%3E%3C/svg%3E';}" 
                alt="UI preview of ${project.title}" 
                class="project-card__image" 
                width="800" 
                height="450">
         </div>
         <div class="project-card__content">
+          <div class="project-card__badges" aria-label="Project categories">
+            ${badgesHTML}
+          </div>
           <h2 class="project-card__title">${project.title}</h2>
           <p class="project-card__description">${project.summary}</p>
           <div class="project-card__tags">
@@ -607,6 +607,7 @@ export function initProjects() {
   const gridContainer = document.getElementById('projects-grid');
   const filterButtons = document.querySelectorAll('.filter-btn');
   const emptyState = document.getElementById('projects-empty');
+  const statusEl = document.getElementById('projects-count-status');
 
   initProjectModal();
 
@@ -619,6 +620,11 @@ export function initProjects() {
   }
 
   if (!gridContainer) return;
+
+  const totalCount = PROJECTS_DATA.length;
+  if (statusEl) {
+    statusEl.textContent = `Showing ${totalCount} of ${totalCount} projects`;
+  }
 
   // Render all 19 entries directly on Projects page (best 4 first, no Show More button)
   gridContainer.innerHTML = PROJECTS_DATA.map((p) =>
@@ -648,6 +654,10 @@ export function initProjects() {
           card.style.display = matches ? 'flex' : 'none';
           if (matches) visibleCount++;
         });
+
+        if (statusEl) {
+          statusEl.textContent = `Showing ${visibleCount} of ${totalCount} projects`;
+        }
 
         if (emptyState) {
           emptyState.style.display = visibleCount === 0 ? 'block' : 'none';

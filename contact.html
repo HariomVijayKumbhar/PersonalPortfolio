@@ -103,6 +103,20 @@
           <!-- 3D Canvas Box -->
           <div class="contact-canvas-wrapper">
             <div id="contact-canvas" class="canvas-container canvas-container--interactive webgl-fallback" role="img" aria-label="Interactive 3D holographic geometry sculpture"></div>
+            <div class="canvas-fallback-visual" aria-hidden="true">
+              <svg width="160" height="160" viewBox="0 0 160 160" fill="none">
+                <polygon points="80,18 134,50 134,110 80,142 26,110 26,50" stroke="#7928ca" stroke-opacity="0.7" stroke-width="1.5" fill="none"/>
+                <polygon points="80,40 115,60 115,100 80,120 45,100 45,60" stroke="#00f0ff" stroke-opacity="0.9" stroke-width="2" fill="#00f0ff" fill-opacity="0.08"/>
+                <line x1="80" y1="18" x2="80" y2="40" stroke="#00f0ff" stroke-opacity="0.4"/>
+                <line x1="134" y1="50" x2="115" y2="60" stroke="#00f0ff" stroke-opacity="0.4"/>
+                <line x1="134" y1="110" x2="115" y2="100" stroke="#00f0ff" stroke-opacity="0.4"/>
+                <line x1="80" y1="142" x2="80" y2="120" stroke="#00f0ff" stroke-opacity="0.4"/>
+                <line x1="26" y1="110" x2="45" y2="100" stroke="#00f0ff" stroke-opacity="0.4"/>
+                <line x1="26" y1="50" x2="45" y2="60" stroke="#00f0ff" stroke-opacity="0.4"/>
+                <circle cx="80" cy="80" r="6" fill="#00f0ff"/>
+              </svg>
+              <span class="canvas-fallback-visual__caption">Holographic Core &bull; Maharashtra, India</span>
+            </div>
           </div>
 
           <div class="contact-channels">
@@ -141,20 +155,25 @@
           </div>
         </div>
 
-        <!-- Column 2: Direct Messaging / Form -->
+        <!-- Column 2: Direct Engagement / Form -->
         <div class="glass-card reveal-on-scroll">
-          <!-- Formspree endpoint not yet configured; form is hidden until Formspree ID is added -->
           <div id="contact-form-unavailable">
-            <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-3);">Connect Directly</h2>
-            <p style="font-size: var(--text-sm); color: var(--text-secondary); margin-bottom: var(--space-6);">
-              Direct form submissions are currently disabled until a Formspree form ID is configured. You can reach out immediately through LinkedIn or inspect my open-source repositories on GitHub.
+            <span class="section-header__tag" style="margin-bottom: var(--space-3);">Collaboration &amp; Hiring</span>
+            <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-3);">Open to Full Stack &amp; AI Roles</h2>
+            <p style="font-size: var(--text-sm); color: var(--text-secondary); margin-bottom: var(--space-5);">
+              Available for full-stack software engineering, AI application development, RAG pipelines, and collaborative technical builds. Reach out directly via LinkedIn or explore my source repositories on GitHub.
             </p>
+            <div class="profile-meta" style="margin-bottom: var(--space-6);">
+              <div class="profile-meta__row"><strong>Primary Stack:</strong> React, Next.js, FastAPI, Node.js, PostgreSQL</div>
+              <div class="profile-meta__row"><strong>AI Engineering:</strong> Autonomous Agents, RAG, Multi-LLM Routing</div>
+              <div class="profile-meta__row"><strong>Location:</strong> Maharashtra, India (Open to Remote / Hybrid)</div>
+            </div>
             <div style="display: flex; flex-wrap: wrap; gap: var(--space-3);">
               <a href="https://www.linkedin.com/in/hariom-kumbhar-4421a133b/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="flex: 1;">
                 <span>Message on LinkedIn</span>
               </a>
               <a href="https://github.com/HariomVijayKumbhar" target="_blank" rel="noopener noreferrer" class="btn btn--secondary" style="flex: 1;">
-                <span>View GitHub</span>
+                <span>Explore GitHub</span>
               </a>
             </div>
           </div>
@@ -216,6 +235,13 @@
           Full Stack Developer | AI Application Developer &bull; Maharashtra, India
         </p>
       </div>
+
+      <nav class="footer__nav" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
 
       <ul class="footer__socials" aria-label="Social Media Links">
         <li>

@@ -110,10 +110,10 @@
           <p style="font-size: var(--text-sm); color: var(--accent-primary); font-weight: 600;">Full Stack | AI Application Developer</p>
           <p style="font-size: var(--text-xs); color: var(--text-muted); margin-bottom: var(--space-2);">Maharashtra, India</p>
 
-          <div style="width: 100%; border-top: 1px solid var(--glass-border); padding-top: var(--space-3); margin-bottom: var(--space-3); display: flex; flex-direction: column; gap: 6px; text-align: left; font-size: var(--text-xs); color: var(--text-secondary);">
-            <div><strong style="color: var(--text-primary);">Degree:</strong> B.Tech Computer Science (2024&ndash;2028)</div>
-            <div><strong style="color: var(--text-primary);">Experience:</strong> Innovation Hacks Intern</div>
-            <div><strong style="color: var(--text-primary);">Focus:</strong> Full Stack, RAG &amp; AI Agents</div>
+          <div class="profile-meta">
+            <div class="profile-meta__row"><strong>Degree:</strong> B.Tech Computer Science (2024&ndash;2028)</div>
+            <div class="profile-meta__row"><strong>Experience:</strong> Innovation Hacks Intern</div>
+            <div class="profile-meta__row"><strong>Focus:</strong> Full Stack, RAG &amp; AI Agents</div>
           </div>
 
           <div style="display: flex; gap: var(--space-2); width: 100%; justify-content: center;">
@@ -167,6 +167,16 @@
             Drag to Rotate Sphere
           </span>
           <div id="skills-sphere-canvas" class="canvas-container canvas-container--interactive webgl-fallback" role="img" aria-label="Interactive 3D spinning sphere displaying technical skills including React, Next.js, React Native, FastAPI, Node.js, Python, PostgreSQL, RAG, AI Agents, and Docker."></div>
+          <div class="canvas-fallback-visual" aria-hidden="true">
+            <svg width="240" height="240" viewBox="0 0 240 240" fill="none">
+              <circle cx="120" cy="120" r="96" stroke="#00f0ff" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="6 6"/>
+              <ellipse cx="120" cy="120" rx="96" ry="38" stroke="#7928ca" stroke-opacity="0.45" stroke-width="1.5"/>
+              <ellipse cx="120" cy="120" rx="38" ry="96" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1.5"/>
+              <polygon points="120,64 168,92 168,148 120,176 72,148 72,92" stroke="#00f0ff" stroke-opacity="0.7" stroke-width="2" fill="#00f0ff" fill-opacity="0.06"/>
+              <circle cx="120" cy="120" r="8" fill="#00f0ff"/>
+            </svg>
+            <p class="canvas-fallback-visual__caption">Interactive 3D Orbit &bull; Full Toolchain Listed Below</p>
+          </div>
         </div>
       </section>
 
@@ -373,6 +383,13 @@
           Full Stack Developer | AI Application Developer &bull; Maharashtra, India
         </p>
       </div>
+
+      <nav class="footer__nav" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
 
       <ul class="footer__socials" aria-label="Social Media Links">
         <li>

@@ -51,11 +51,11 @@
   --text-sm: clamp(0.8125rem, 0.75rem + 0.3vw, 0.875rem);
   --text-base: clamp(0.9375rem, 0.875rem + 0.35vw, 1.0625rem);
   --text-lg: clamp(1.0625rem, 0.98rem + 0.45vw, 1.2rem);
-  --text-xl: clamp(1.2rem, 1.08rem + 0.65vw, 1.4rem);
-  --text-2xl: clamp(1.4rem, 1.2rem + 1vw, 1.75rem);
-  --text-3xl: clamp(1.625rem, 1.3rem + 1.4vw, 2.25rem);
-  --text-page-title: clamp(1.875rem, 1.45rem + 1.8vw, 2.75rem);
-  --text-hero: clamp(2.125rem, 1.55rem + 2.6vw, 3.625rem);
+  --text-xl: clamp(1.15rem, 1.05rem + 0.55vw, 1.35rem);
+  --text-2xl: clamp(1.375rem, 1.2rem + 0.9vw, 1.7rem);
+  --text-3xl: clamp(1.625rem, 1.3rem + 1.3vw, 2.2rem);
+  --text-page-title: clamp(1.875rem, 1.45rem + 1.7vw, 2.65rem);
+  --text-hero: clamp(2.1rem, 1.5rem + 2.2vw, 3.35rem);
 
   /* Spacing Scale */
   --space-1: 0.25rem;
@@ -336,7 +336,13 @@ h2.section-header__title {
   -webkit-backdrop-filter: var(--glass-blur);
   border-bottom: 1px solid var(--glass-border);
   z-index: 1000;
-  transition: background var(--transition-base), border-color var(--transition-base);
+  transition: background var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.header.is-scrolled {
+  background: var(--bg-elevated);
+  border-bottom-color: var(--glass-border-hover);
+  box-shadow: var(--shadow-md);
 }
 
 .header__inner {
@@ -674,9 +680,30 @@ h2.section-header__title {
   animation: meshMove 15s ease infinite alternate;
 }
 
-@keyframes meshMove {
-  0% { background-position: 0% 0%; }
-  100% { background-position: 100% 100%; }
+/* Fallback SVG visuals inside 3D wrappers (auto-hidden once WebGL mounts) */
+.canvas-fallback-visual {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  text-align: center;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.canvas-container.has-webgl ~ .canvas-fallback-visual,
+.has-webgl .canvas-fallback-visual {
+  display: none;
+}
+
+.canvas-fallback-visual__caption {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
 }
 
 /* --------------------------------------------------------------------------
@@ -716,10 +743,51 @@ h2.section-header__title {
   );
 }
 
+.hero__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
 .hero__content {
   position: relative;
   z-index: 10;
   max-width: 680px;
+}
+
+.hero__panel {
+  position: relative;
+  z-index: 10;
+  display: none;
+}
+
+.hero__panel-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.hero__panel-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--glass-border);
+  font-size: var(--text-sm);
+}
+
+.hero__panel-label {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.hero__panel-value {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-align: right;
 }
 
 .hero__badge {
@@ -820,6 +888,23 @@ h2.section-header__title {
   background-color: var(--bg-tertiary);
 }
 
+.profile-meta {
+  width: 100%;
+  border-top: 1px solid var(--glass-border);
+  padding-top: var(--space-4);
+  margin-bottom: var(--space-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  text-align: left;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.profile-meta__row strong {
+  color: var(--text-primary);
+}
+
 .bio-card {
   display: flex;
   flex-direction: column;
@@ -827,6 +912,7 @@ h2.section-header__title {
 }
 
 .bio-card__title {
+  font-size: var(--text-xl);
   margin-bottom: var(--space-3);
 }
 
@@ -968,7 +1054,17 @@ h2.section-header__title {
   flex-wrap: wrap;
   justify-content: center;
   gap: var(--space-2);
-  margin-bottom: var(--space-10);
+  margin-bottom: var(--space-4);
+}
+
+.projects-status {
+  text-align: center;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-8);
 }
 
 .filter-btn {
@@ -1063,19 +1159,21 @@ h2.section-header__title {
 }
 
 .project-card__content {
-  padding: var(--space-6);
+  padding: var(--space-5) var(--space-6) var(--space-6);
   display: flex;
   flex-direction: column;
   flex-grow: 1;
 }
 
 .project-card__title {
-  font-size: var(--text-xl);
+  font-size: var(--text-lg);
+  line-height: 1.35;
   margin-bottom: var(--space-2);
 }
 
 .project-card__description {
   font-size: var(--text-sm);
+  line-height: 1.6;
   color: var(--text-secondary);
   margin-bottom: var(--space-4);
   flex-grow: 1;
@@ -1085,7 +1183,7 @@ h2.section-header__title {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2);
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-5);
 }
 
 .project-card__footer {
@@ -1095,15 +1193,12 @@ h2.section-header__title {
   margin-top: auto;
 }
 
-/* Category Badges on Project Cards */
+/* Category Badges inside Card Content (keeps UI preview unobstructed) */
 .project-card__badges {
-  position: absolute;
-  top: var(--space-3);
-  left: var(--space-3);
-  z-index: 6;
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-1);
+  margin-bottom: var(--space-3);
 }
 
 .badge {
@@ -1113,7 +1208,7 @@ h2.section-header__title {
 }
 
 [data-theme="light"] .badge--cyber {
-  background: rgba(255, 255, 255, 0.92);
+  background: var(--accent-glow-subtle);
   color: var(--accent-primary);
 }
 
@@ -1124,12 +1219,9 @@ h2.section-header__title {
   text-transform: uppercase;
   letter-spacing: 0.5px;
   border-radius: var(--radius-full);
-  background: rgba(10, 11, 16, 0.88);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border: 1px solid var(--accent-primary);
+  background: var(--accent-glow-subtle);
+  border: 1px solid var(--glass-border-hover);
   color: var(--accent-primary);
-  box-shadow: 0 0 10px var(--accent-glow-subtle);
 }
 
 /* Show More Projects Collapsible Classes */
@@ -1513,7 +1605,24 @@ h2.section-header__title {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: var(--space-6);
+  gap: var(--space-5);
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-5);
+}
+
+.footer__nav a {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.footer__nav a:hover {
+  color: var(--accent-primary);
 }
 
 .footer__socials {
@@ -1720,14 +1829,32 @@ h2.section-header__title {
 
   .footer__inner {
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: space-between;
+    text-align: left;
+  }
+
+  .footer__copyright {
+    width: 100%;
+    text-align: center;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--glass-border);
   }
 }
 
 /* Desktop & Up (1024px) */
 @media (min-width: 1024px) {
+  .hero__grid {
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: var(--space-10);
+  }
+
+  .hero__panel {
+    display: block;
+  }
+
   .section {
-    padding-block: var(--space-20);
+    padding-block: var(--space-16);
   }
 
   .projects-grid {

@@ -157,6 +157,36 @@ function initMobileNav() {
   mobileLinks.forEach((link) => {
     link.addEventListener('click', () => closeMenu(false));
   });
+
+  // Trap Tab focus inside open mobile drawer
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab' || menuToggle.getAttribute('aria-expanded') !== 'true') return;
+    const focusables = [menuToggle, ...Array.from(mobileLinks)];
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  });
+}
+
+// ----------------------------------------------------------------------------
+// 3B. SCROLLED HEADER ELEVATION
+// ----------------------------------------------------------------------------
+function initHeaderScroll() {
+  const header = document.querySelector('.header');
+  if (!header) return;
+
+  const updateHeader = () => {
+    header.classList.toggle('is-scrolled', window.scrollY > 16);
+  };
+
+  updateHeader();
+  window.addEventListener('scroll', updateHeader, { passive: true });
 }
 
 // ----------------------------------------------------------------------------
@@ -336,6 +366,7 @@ function initStatCounters() {
 // ----------------------------------------------------------------------------
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  initHeaderScroll();
   initMobileNav();
   initActiveNav();
   initScrollReveal();

@@ -36,6 +36,7 @@ export function initContact3D() {
   renderer.setSize(width, height);
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
   container.appendChild(renderer.domElement);
+  container.classList.add('has-webgl');
 
   // 2. Lights
   const ambientLight = new THREE.AmbientLight(0xffffff, 0.8);
