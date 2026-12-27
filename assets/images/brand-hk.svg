@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="navBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b101d"/>
+      <stop offset="100%" stop-color="#171d33"/>
+    </linearGradient>
+    <linearGradient id="navGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#7928ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="64" fill="url(#navBg)"/>
+  <circle cx="64" cy="64" r="54" fill="none" stroke="url(#navGrad)" stroke-width="2" stroke-dasharray="6 5" opacity="0.6"/>
+  <circle cx="64" cy="64" r="44" fill="rgba(0,240,255,0.06)" stroke="#242c44" stroke-width="1.5"/>
+  <text x="64" y="77" font-family="'Space Grotesk', system-ui, sans-serif" font-size="40" font-weight="700" fill="url(#navGrad)" text-anchor="middle" letter-spacing="1.5">HK</text>
+</svg>

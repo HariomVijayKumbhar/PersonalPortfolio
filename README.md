@@ -66,6 +66,7 @@ portfolio-3d/
     │   └── contact.js          # Real-time regex form validation & Formspree submission handler
     ├── images/
     │   ├── avatar-hk.svg       # HK monogram profile emblem
+    │   ├── brand-hk.svg        # HK navbar & footer brand emblem
     │   ├── og-image.png        # 1200x630 Open Graph & Twitter preview banner
     │   ├── favicon.svg         # SVG favicon
     │   └── projects/           # Custom UI preview SVGs for all 19 portfolio entries

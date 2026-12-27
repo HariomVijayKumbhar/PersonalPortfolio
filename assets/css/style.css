@@ -356,12 +356,39 @@ h2.section-header__title {
 .brand {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--space-3);
   font-family: var(--font-heading);
   font-size: var(--text-xl);
   font-weight: 700;
   color: var(--text-primary);
   text-decoration: none;
+}
+
+.brand__emblem {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  padding: 2px;
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+  box-shadow: 0 0 14px var(--accent-glow);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.brand:hover .brand__emblem {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px var(--accent-glow);
+}
+
+.brand__emblem img {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  display: block;
 }
 
 .brand__badge {
